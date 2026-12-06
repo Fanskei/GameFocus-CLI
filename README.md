@@ -11,7 +11,7 @@
 [![License](https://img.shields.io/badge/license-MIT-22c55e?style=for-the-badge)](#лицензия)
 [![Dependencies](https://img.shields.io/badge/deps-psutil%20%C2%B7%20rich-f59e0b?style=for-the-badge)](#установка)
 [![Single File](https://img.shields.io/badge/single--file-gamefocus.py-8b5cf6?style=for-the-badge)](#почему-один-файл)
-
+[![Built with Claude](https://img.shields.io/badge/Built_with-Claude_Code-D97757?style=for-the-badge)](https://claude.ai)
 </div>
 
 ---
@@ -272,6 +272,11 @@ Issues и pull requests приветствуются. Пара правил:
 ## 📄 Лицензия
 
 MIT — делайте что хотите, только не жалуйтесь, если заморозите что-то важное и не прочитаете FAQ.
+
+## Авторы и благодарности (Credits)
+
+- **Идея, архитектура, тестирование и сборка:** [Fanskei](https://github.com/Fanskei)
+- **AI-помощник при написании кода:** [Claude](https://claude.ai) (Anthropic) via Claude Code
 
 <div align="center">
 

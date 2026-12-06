@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "_comment": "Списки можно свободно редактировать. Ключ 'protected_extra' только ДОБАВЛЯЕТ защиту: встроенный защитный список отключить нельзя.",
+  "background_targets": {
+    "browsers": [
+      "chrome.exe",
+      "msedge.exe",
+      "firefox.exe",
+      "opera.exe",
+      "brave.exe",
+      "vivaldi.exe",
+      "yandex.exe",
+      "browser.exe"
+    ],
+    "launchers": [
+      "steamwebhelper.exe",
+      "epicgameslauncher.exe",
+      "eadesktop.exe",
+      "origin.exe",
+      "battle.net.exe",
+      "galaxyclient.exe",
+      "ubisoftconnect.exe",
+      "riotclientservices.exe",
+      "riotclientux.exe",
+      "goggalaxy.exe",
+      "playnite.desktopapp.exe"
+    ],
+    "messengers": [
+      "discord.exe",
+      "telegram.exe",
+      "whatsapp.exe",
+      "slack.exe",
+      "skype.exe",
+      "viber.exe",
+      "zoom.exe",
+      "teams.exe",
+      "ms-teams.exe",
+      "element.exe"
+    ],
+    "cloud_sync": [
+      "onedrive.exe",
+      "dropbox.exe",
+      "googledrivefs.exe",
+      "megasync.exe",
+      "nextcloud.exe",
+      "yandexdisk.exe"
+    ]
+  },
+  "protected_extra": [],
+  "options": {
+    "confirm_before_suspend": true,
+    "clear_memory": true,
+    "monitor_refresh_hz": 1.0,
+    "restore_on_startup_prompt": true
+  }
+}
